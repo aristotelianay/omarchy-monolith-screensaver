@@ -1,5 +1,8 @@
 # Monolith — Omarchy Screensaver
 
+![Monolith — Omarchy Screensaver](docs/preview.gif)
+
+
 Architectural fluted-glass optical refraction slicing a drifting oblique luminous slab across cylindrical vertical ribs. Adapts automatically to every Omarchy theme — smoked architectural glass in dark themes and Tadao Ando sunlit gallery glass in light themes.
 
 ## Install & Pick (`Omarchy edge` — Native Idle Screensaver)
